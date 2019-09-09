@@ -1,1 +1,0 @@
-<img src="test.jpeg" onerror="alert(1)">
